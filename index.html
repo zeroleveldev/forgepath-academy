@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10191c">
+  <meta name="description" content="Forgepath Academy is an original RPG-inspired programming curriculum for independent learners.">
+  <title>Forgepath Academy</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#lesson">Skip to current quest</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Forgepath Academy home"><span aria-hidden="true">✦</span> Forgepath</a>
+    <div class="header-actions">
+      <span id="save-status" class="save-status" aria-live="polite">Progress stays on this device</span>
+      <button class="button quiet" id="reset-progress" type="button">Reset</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">A self-paced coding expedition</p>
+      <h1 id="page-title">Build your way from first signal to dependable systems.</h1>
+      <p class="hero-copy">Fifty short, original quests across Python, Bash, JavaScript backend work, networking, and C. Learn a concept, try the example locally, prove it with a quick check, then open the next route.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#lesson">Continue the expedition</a>
+        <a class="button secondary" href="#map">View the realm map</a>
+      </div>
+    </section>
+
+    <section class="status-grid" aria-label="Your expedition status">
+      <article class="status-card"><span class="status-label">Rank</span><strong id="rank">Trailhand</strong><span id="level-detail">Level 1</span></article>
+      <article class="status-card"><span class="status-label">Experience</span><strong id="xp">0 XP</strong><span id="xp-detail">0 / 2,000 collected</span></article>
+      <article class="status-card"><span class="status-label">Quest marks</span><strong id="marks">0 / 50</strong><span id="marks-detail">Begin with Signal Fires</span></article>
+    </section>
+
+    <section id="lesson" class="lesson-wrap" aria-labelledby="lesson-title">
+      <article class="quest-card">
+        <div class="quest-heading">
+          <div><p id="realm-label" class="eyebrow"></p><h2 id="lesson-title"></h2></div>
+          <span class="xp-chip">+40 XP</span>
+        </div>
+        <p id="mission" class="mission"></p>
+        <div class="practice-block">
+          <div class="practice-heading"><h3>Try it locally</h3><button id="copy-code" class="button quiet small" type="button">Copy example</button></div>
+          <pre><code id="code"></code></pre>
+          <p class="hint">Run or adapt this in your own editor or terminal. This site does not execute code or send your work anywhere.</p>
+        </div>
+        <form id="quiz" class="quiz" aria-labelledby="quiz-title">
+          <fieldset>
+            <legend id="quiz-title">Quick check</legend>
+            <p id="question" class="question"></p>
+            <div id="options" class="options"></div>
+          </fieldset>
+          <section id="milestone" class="milestone" hidden aria-labelledby="milestone-title">
+            <p class="eyebrow">Milestone project</p>
+            <h3 id="milestone-title"></h3>
+            <p id="milestone-deliverable"></p>
+            <ul id="milestone-rubric" class="rubric"></ul>
+            <label for="project-source">Paste your source, script, or field guide for the evidence gate</label>
+            <textarea id="project-source" rows="12" spellcheck="false" placeholder="Paste your project here. It is checked in this browser only and is not saved or sent."></textarea>
+            <p class="hint">The gate checks visible evidence for each taught concept. It cannot run or certify your project; run it locally before claiming the milestone.</p>
+          </section>
+          <button class="button primary" type="submit">Claim quest mark</button>
+          <p id="feedback" class="feedback" aria-live="polite"></p>
+        </form>
+      </article>
+      <aside class="next-card" aria-label="Expedition guide">
+        <p class="eyebrow">Expedition guide</p>
+        <h2>One quest at a time.</h2>
+        <p>Each correct check gives 40 XP and opens the next quest. Return to completed quests whenever you want a refresher.</p>
+        <div class="legend"><span><i class="done-dot"></i> complete</span><span><i class="current-dot"></i> ready</span><span><i class="locked-dot"></i> ahead</span></div>
+      </aside>
+    </section>
+
+    <section id="map" class="map" aria-labelledby="map-title">
+      <div class="section-heading"><div><p class="eyebrow">Realm map</p><h2 id="map-title">Five routes, one craft.</h2></div><p>Routes are sequenced to build broad systems instincts. Your map unlocks in order.</p></div>
+      <div id="campaigns" class="campaigns"></div>
+    </section>
+
+    <section class="principles" aria-labelledby="principles-title">
+      <p class="eyebrow">Learning rules</p>
+      <h2 id="principles-title">Make the work visible.</h2>
+      <div class="principle-grid">
+        <article><h3>Keep it small</h3><p>Read one idea, change one example, and check one result before widening the problem.</p></article>
+        <article><h3>Use real tools</h3><p>Practice examples in your own local setup. Your computer is the lab; this page is the field guide.</p></article>
+        <article><h3>Preserve proof</h3><p>Tests, logs, and calm notes let you explain what happened and improve the next attempt.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>Forgepath Academy · Original learning material · Progress is stored only in this browser.</footer>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

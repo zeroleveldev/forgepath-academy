@@ -1,0 +1,58 @@
+# Python realm: 120-lesson quality-gated backlog
+
+**Status key:** ✅ implemented + browser-tested · 🟡 authored/tested before release · ⚪ planned only. A planned lesson is not counted as curriculum until it has original teaching, three hints, two explained mistakes, a reference solution, multiple behavioral tests, an incorrect-solution regression, and a browser execution test.
+
+## Chapter 1 — First Flame (10 lessons) ✅
+
+Prerequisite: none. Functions, numeric values, Boolean choices, loops, list filtering, defensive guard clauses, debugging, formatted strings, empty collections, and the Camp Ledger project. The current runtime and every reference path are browser-tested.
+
+## Chapter 2 — Names and Shapes (10 lessons) 🟡
+
+Prerequisite: First Flame. Variables, assignment, integers/floats, strings, Booleans, `type`, conversion, operator precedence, comparison, and truthiness. **Project:** a trail-ration calculator that rejects invalid quantities. Tests cover zero, negative, decimal, and malformed input boundaries.
+
+## Chapter 3 — Decisions and Repetition (10 lessons) ⚪
+
+Prerequisite: Names and Shapes. `if`/`elif`/`else`, nested decisions, `while`, `for`, `range`, `break`, `continue`, sentinel loops, and input validation. **Project:** a turn-based camp watch simulator with deterministic test inputs.
+
+## Chapter 4 — Text and Records (10 lessons) ⚪
+
+Prerequisite: Decisions and Repetition. String indexing, slices, methods, splitting/joining, formatting, dictionaries, dictionary iteration, sets, tuples, and collection selection. **Project:** an incident-note formatter that de-duplicates tags and produces stable output.
+
+## Chapter 5 — Functions That Last (10 lessons) ⚪
+
+Prerequisite: Text and Records. Function contracts, local scope, defaults, keyword arguments, return versus print, docstrings, decomposition, pure functions, and lightweight type hints. **Project:** a reusable travel-planning module exercised through public functions only.
+
+## Chapter 6 — Files and Structured Data (10 lessons) ⚪
+
+Prerequisite: Functions That Last. Virtual filesystem model, paths, `with open`, read/write/append, CSV-like rows, JSON encode/decode, error paths, and safe overwrite patterns. **Project:** a local quest-log exporter/importer with corrupt-file recovery. Browser tests assert actual Pyodide filesystem output.
+
+## Chapter 7 — Errors, Tests, and Debugging (10 lessons) ⚪
+
+Prerequisite: Files and Structured Data. Tracebacks, exception types, `try`/`except`/`finally`, raising useful errors, assertions, test cases, edge cases, debug prints, and regression discipline. **Project:** repair a deliberately flawed supply parser and explain each failure.
+
+## Chapter 8 — Objects and Modeling (10 lessons) ⚪
+
+Prerequisite: Functions That Last. Classes, instances, attributes, constructors, methods, `__repr__`, equality, composition, invariants, and choosing classes versus dictionaries. **Project:** a small equipment inventory model with behavior tests.
+
+## Chapter 9 — Modules and Automation (10 lessons) ⚪
+
+Prerequisite: Files and Objects. Imports, standard library exploration, `pathlib`, `datetime`, `random` with seeded tests, command-line argument concepts, environment limitations in browsers, and automation design. **Project:** a deterministic housekeeping report using only virtual files.
+
+## Chapter 10 — Data Structures and Algorithms (10 lessons) ⚪
+
+Prerequisite: Objects and Tests. Linear search, counting, frequency maps, sorting keys, stacks, queues, recursion limits, Big-O intuition, and selecting structures. **Project:** a route-priority planner that compares predictable data sets.
+
+## Chapter 11 — Defensive Programming and Data Safety (10 lessons) ⚪
+
+Prerequisite: Errors and Files. Validate external data, allowlists, path containment, safe parsing, no `eval`, secrets boundaries, logging safely, simple hashing concepts, rate-limit concepts, and threat-model language. **Project:** a safe import validator. It teaches defense; it does not supply exploit payloads or uncontrolled network targets.
+
+## Chapter 12 — Python Field Project (10 lessons) ⚪
+
+Prerequisite: Chapters 1–11. Plan requirements, sketch data, write tests first, implement modules, persist JSON, recover failures, document limits, profile a small case, refactor, and present a functional final project. **Boss:** an offline expedition log with import/export, filtering, tests, and a written tradeoff note.
+
+## Release gates
+
+- Each chapter is its own release candidate with a published test summary.
+- At least one correct reference solution and two plausible broken submissions are run through every lesson contract.
+- New chapters cannot overwrite existing browser progress; schema migration, import/export, and prior completed drafts are regression-tested before publish.
+- Bosses require functionally passing projects. They never use multiple-choice or source-keyword evidence as certification.

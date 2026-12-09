@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#10191c">
   <meta name="description" content="Forgepath Academy is an original RPG-inspired programming curriculum for independent learners.">
   <title>Forgepath Academy</title>
-  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#lesson">Skip to current quest</a>
+  <a class="skip-link" href="#python-chapter">Skip to Python chapter</a>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Forgepath Academy home"><span aria-hidden="true">✦</span> Forgepath</a>
     <div class="header-actions">
@@ -24,7 +24,7 @@
       <h1 id="page-title">Build your way from first signal to dependable systems.</h1>
       <p class="hero-copy">Fifty short, original quests across Python, Bash, JavaScript backend work, networking, and C. Learn a concept, try the example locally, prove it with a quick check, then open the next route.</p>
       <div class="hero-actions">
-        <a class="button primary" href="#lesson">Continue the expedition</a>
+        <a class="button primary" href="#python-chapter">Begin interactive Python</a>
         <a class="button secondary" href="#map">View the realm map</a>
       </div>
     </section>
@@ -33,6 +33,10 @@
       <article class="status-card"><span class="status-label">Rank</span><strong id="rank">Trailhand</strong><span id="level-detail">Level 1</span></article>
       <article class="status-card"><span class="status-label">Experience</span><strong id="xp">0 XP</strong><span id="xp-detail">0 / 2,000 collected</span></article>
       <article class="status-card"><span class="status-label">Quest marks</span><strong id="marks">0 / 50</strong><span id="marks-detail">Begin with Signal Fires</span></article>
+    </section>
+
+    <section id="python-chapter" class="python-chapter" aria-label="Interactive Python First Flame chapter">
+      <div id="python-chapter-root"></div>
     </section>
 
     <section id="lesson" class="lesson-wrap" aria-labelledby="lesson-title">
@@ -90,6 +94,6 @@
     </section>
   </main>
   <footer>Forgepath Academy · Original learning material · Progress is stored only in this browser.</footer>
-  <script type="module" src="./src/app.js"></script>
+  <script type="module" src="./assets/app.js"></script>
 </body>
 </html>

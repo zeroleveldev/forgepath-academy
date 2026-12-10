@@ -30,9 +30,9 @@ Prerequisite: Whispers in the Archive. Creating lists; indexing, negative indexi
 
 Prerequisite: Supply Lines. Dictionary creation, lookup, safe `get`, updates, iteration, counting, sets, deduplication, set operations, and nested-data debugging. **Boss:** an independent gatehouse shortage register. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
-## Chapter 8 — Objects and Modeling (10 lessons) ⚪
+## Chapter 8 — Workshop Keep: Errors and Debugging (10 lessons) ✅
 
-Prerequisite: Functions That Last. Classes, instances, attributes, constructors, methods, `__repr__`, equality, composition, invariants, and choosing classes versus dictionaries. **Project:** a small equipment inventory model with behavior tests.
+Prerequisite: Gatehouse Registers. Tracebacks, exceptions, safe recovery, validation, assertions, edge cases, debugging output, and defensive record parsing. **Boss:** independently repair a damaged keep-log parser. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
 ## Chapter 9 — Modules and Automation (10 lessons) ⚪
 

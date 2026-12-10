@@ -42,9 +42,9 @@ Prerequisite: Workshop Keep. Browser-safe file concepts, JSON encode/decode, rec
 
 Prerequisite: Archive Engines. Classes, instances, attributes, constructors, methods, `__repr__`, equality, composition, invariants, and selecting classes versus dictionaries. **Boss:** independently build a clockwork workshop inventory model. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
-## Chapter 11 — Defensive Programming and Data Safety (10 lessons) ⚪
+## Chapter 11 — Routeforge: Algorithms and Data Structures (10 lessons) ✅
 
-Prerequisite: Errors and Files. Validate external data, allowlists, path containment, safe parsing, no `eval`, secrets boundaries, logging safely, simple hashing concepts, rate-limit concepts, and threat-model language. **Project:** a safe import validator. It teaches defense; it does not supply exploit payloads or uncontrolled network targets.
+Prerequisite: Clockwork Hall. Linear search, frequency maps, sort keys, stack/queue behavior, traversal, algorithm choice, Big-O intuition, bounded recursion, and debugging correctness. **Boss:** independently build a route-priority planner. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
 ## Chapter 12 — Python Field Project (10 lessons) ⚪
 

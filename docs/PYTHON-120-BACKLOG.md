@@ -26,9 +26,9 @@ Prerequisite: March of the Lanterns. Trimming, case normalization, character cou
 
 Prerequisite: Whispers in the Archive. Creating lists; indexing, negative indexing, slices, mutation, updates, iteration, sorting/searching, tuples, nested collections, and debugging. **Boss:** an independent inventory manager that reports sorted shortages from requested supplies and stock counts. Guided contracts and distinct empty-editor independent assessments are browser-tested.
 
-## Chapter 7 — Errors, Tests, and Debugging (10 lessons) ⚪
+## Chapter 7 — Gatehouse Registers: Dictionaries and Sets (10 lessons) ✅
 
-Prerequisite: Files and Structured Data. Tracebacks, exception types, `try`/`except`/`finally`, raising useful errors, assertions, test cases, edge cases, debug prints, and regression discipline. **Project:** repair a deliberately flawed supply parser and explain each failure.
+Prerequisite: Supply Lines. Dictionary creation, lookup, safe `get`, updates, iteration, counting, sets, deduplication, set operations, and nested-data debugging. **Boss:** an independent gatehouse shortage register. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
 ## Chapter 8 — Objects and Modeling (10 lessons) ⚪
 

@@ -1,6 +1,6 @@
 # Forgepath Academy development status
 
-Updated for the pending **v1.2.0** release candidate. This distinguishes shipped, test-backed work from planned work. No item marked planned is represented as usable on the public site.
+Updated for the verified **v1.2.1** public release. This distinguishes shipped, test-backed work from planned work. No item marked planned is represented as usable on the public site.
 
 ## Implemented and tested locally
 

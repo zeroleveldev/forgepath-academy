@@ -6,9 +6,9 @@
 
 Prerequisite: none. Functions, numeric values, Boolean choices, loops, list filtering, defensive guard clauses, debugging, formatted strings, empty collections, and the Camp Ledger project. The current runtime and every reference path are browser-tested.
 
-## Chapter 2 — Names and Shapes (10 lessons) 🟡
+## Chapter 2 — Ledger of Names: Variables and Data Types (10 lessons) ✅
 
-Prerequisite: First Flame. Variables, assignment, integers/floats, strings, Booleans, `type`, conversion, operator precedence, comparison, and truthiness. **Project:** a trail-ration calculator that rejects invalid quantities. Tests cover zero, negative, decimal, and malformed input boundaries.
+Prerequisite: First Flame. Variables, assignment, integers, floats, strings, Booleans, `type`, numeric conversion, arithmetic, and f-string formatting. **Boss:** the Quartermaster Ledger, which produces an exact decimal supply label from item, count, and price inputs. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
 ## Chapter 3 — Decisions and Repetition (10 lessons) ⚪
 

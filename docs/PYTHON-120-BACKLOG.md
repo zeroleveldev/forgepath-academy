@@ -22,9 +22,9 @@ Prerequisite: Watchtower Judgement. `for`, `range`, accumulators, `break`, `cont
 
 Prerequisite: March of the Lanterns. Trimming, case normalization, character counts, splitting, replacing, searching, joining, ordered text cleanup, and a debugging repair. **Boss:** a comma-separated archive reporter that preserves order, skips blank fields, and formats a truthful count. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
-## Chapter 6 — Files and Structured Data (10 lessons) ⚪
+## Chapter 6 — Supply Lines: Lists and Tuples (10 lessons) ✅
 
-Prerequisite: Functions That Last. Virtual filesystem model, paths, `with open`, read/write/append, CSV-like rows, JSON encode/decode, error paths, and safe overwrite patterns. **Project:** a local quest-log exporter/importer with corrupt-file recovery. Browser tests assert actual Pyodide filesystem output.
+Prerequisite: Whispers in the Archive. Creating lists; indexing, negative indexing, slices, mutation, updates, iteration, sorting/searching, tuples, nested collections, and debugging. **Boss:** an independent inventory manager that reports sorted shortages from requested supplies and stock counts. Guided contracts and distinct empty-editor independent assessments are browser-tested.
 
 ## Chapter 7 — Errors, Tests, and Debugging (10 lessons) ⚪
 

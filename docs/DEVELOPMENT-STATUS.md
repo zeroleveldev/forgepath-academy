@@ -1,24 +1,24 @@
 # Forgepath Academy development status
 
-Updated for the verified **v1.3.0** public release. This distinguishes shipped, test-backed work from planned work. No item marked planned is represented as usable on the public site.
+Updated for the verified **v1.4.0** public release. This distinguishes shipped, test-backed work from planned work. No item marked planned is represented as usable on the public site.
 
 ## Implemented and tested locally
 
-- **Original Python curriculum:** 20 sequential interactive beginner lessons across First Flame and Ledger of Names (Variables and Data Types). Every lesson includes an objective, explanation, commented example, three hints, common-mistake explanations, functional tests, and chapter boss; each completed chapter also includes a debugging quest.
+- **Original Python curriculum:** 30 sequential interactive beginner lessons across First Flame, Ledger of Names, and Watchtower Judgement (Conditions and Boolean Logic). Every lesson includes an objective, explanation, commented example, three hints, common-mistake explanations, functional tests, and chapter boss; each completed chapter also includes a debugging quest.
 - **Real Python learning engine:** CodeMirror editor, self-hosted Pyodide in a terminable module worker, separate Run and Submit actions, bounded source/output, visible stdout/stderr/tracebacks, eight-second timeout recovery, and behavior-based functional grading.
 - **Progress safeguards:** sequential unlocks only after passing behavior contracts; automatic local drafts; validated First Flame-only import/export; malformed, unknown, duplicate, or out-of-order backups are rejected.
 - **Learning usability:** readable text-size control, dyslexia-friendly reading mode, collapsible instructions, focus/full-screen fallback, mobile code-symbol buttons, review cycling, and a searchable First Flame Python reference.
-- **Quality evidence:** automated Node contracts plus live bundled-browser tests for every correct and one plausible broken solution across both completed Python chapters; timeout/recovery, progress migration, mobile viewport controls, import/export, and reference search are also covered.
+- **Quality evidence:** automated Node contracts plus live bundled-browser tests for every correct and one plausible broken solution across all three completed Python chapters; timeout/recovery, progress migration, mobile viewport controls, import/export, and reference search are also covered.
 
 ## Verified public baseline
 
 - Public URL: https://zeroleveldev.github.io/forgepath-academy/
-- Stable predecessor tag: `v1.2.1`
-- The v1.2.1 Pages artifact remains an immutable fallback. v1.3.0 adds the second complete Python chapter only after its fresh static artifact, served bytes, and browser flow are verified.
+- Stable predecessor tag: `v1.3.0`
+- The v1.3.0 Pages artifact remains an immutable fallback. v1.4.0 adds the third complete Python chapter only after its fresh static artifact, served bytes, and browser flow are verified.
 
 ## Planned, not yet implemented
 
-- **Python 120:** Ten further quality-gated chapters remain; see [`PYTHON-120-BACKLOG.md`](PYTHON-120-BACKLOG.md). The first 20 lessons across the first two chapters are complete; the remaining 100 lessons are not yet implemented.
+- **Python 120:** Nine further quality-gated chapters remain; see [`PYTHON-120-BACKLOG.md`](PYTHON-120-BACKLOG.md). The first 30 lessons across the first three chapters are complete; the remaining 90 lessons are not yet implemented.
 - **Realm map and RPG systems:** rename/rebuild the map around six original realms — First Flame, Iron Citadel, Arcane Foundry, Stormbound Isles, Abyssal Forge, and Tower of Logic — then add meaningful classes, equipment, achievements, story gates, skill trees, and project bosses.
 - **Other execution engines:** isolated JavaScript execution; constrained browser Bash with an explicit virtual environment; optional local runners for Bash/Linux and C; simulated-network labs only. None is currently advertised as live execution.
 - **Cross-device/offline:** whole-academy versioned backup, then carefully tested service-worker caching. Current backups cover only First Flame, intentionally leaving unrelated saved progress alone.

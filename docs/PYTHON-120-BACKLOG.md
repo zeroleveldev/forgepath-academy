@@ -10,9 +10,9 @@ Prerequisite: none. Functions, numeric values, Boolean choices, loops, list filt
 
 Prerequisite: First Flame. Variables, assignment, integers, floats, strings, Booleans, `type`, numeric conversion, arithmetic, and f-string formatting. **Boss:** the Quartermaster Ledger, which produces an exact decimal supply label from item, count, and price inputs. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
-## Chapter 3 — Decisions and Repetition (10 lessons) ⚪
+## Chapter 3 — Watchtower Judgement: Conditions and Boolean Logic (10 lessons) ✅
 
-Prerequisite: Names and Shapes. `if`/`elif`/`else`, nested decisions, `while`, `for`, `range`, `break`, `continue`, sentinel loops, and input validation. **Project:** a turn-based camp watch simulator with deterministic test inputs.
+Prerequisite: Ledger of Names. Ordered `if`/`elif`/`else` decisions, comparisons, Boolean `and`/`or`/`not`, threshold boundaries, overnight ranges, defensive port validation, log status, and command exit-code decisions. **Boss:** an ordered watchtower report that prioritizes intrusion alarms, then a lighting request, then all-clear status. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
 ## Chapter 4 — Text and Records (10 lessons) ⚪
 

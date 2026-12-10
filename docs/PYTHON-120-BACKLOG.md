@@ -18,9 +18,9 @@ Prerequisite: Ledger of Names. Ordered `if`/`elif`/`else` decisions, comparisons
 
 Prerequisite: Watchtower Judgement. `for`, `range`, accumulators, `break`, `continue`, `while`, `enumerate`, and ordered list output. **Boss:** a patrol summary that ignores damaged dispatches, stops at a trail marker, and reports only usable callsigns. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
-## Chapter 5 — Functions That Last (10 lessons) ⚪
+## Chapter 5 — Whispers in the Archive: Strings and Text Processing (10 lessons) ✅
 
-Prerequisite: Text and Records. Function contracts, local scope, defaults, keyword arguments, return versus print, docstrings, decomposition, pure functions, and lightweight type hints. **Project:** a reusable travel-planning module exercised through public functions only.
+Prerequisite: March of the Lanterns. Trimming, case normalization, character counts, splitting, replacing, searching, joining, ordered text cleanup, and a debugging repair. **Boss:** a comma-separated archive reporter that preserves order, skips blank fields, and formats a truthful count. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
 ## Chapter 6 — Files and Structured Data (10 lessons) ⚪
 

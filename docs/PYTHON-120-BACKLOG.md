@@ -14,9 +14,9 @@ Prerequisite: First Flame. Variables, assignment, integers, floats, strings, Boo
 
 Prerequisite: Ledger of Names. Ordered `if`/`elif`/`else` decisions, comparisons, Boolean `and`/`or`/`not`, threshold boundaries, overnight ranges, defensive port validation, log status, and command exit-code decisions. **Boss:** an ordered watchtower report that prioritizes intrusion alarms, then a lighting request, then all-clear status. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
-## Chapter 4 — Text and Records (10 lessons) ⚪
+## Chapter 4 — March of the Lanterns: Loops and Iteration (10 lessons) ✅
 
-Prerequisite: Decisions and Repetition. String indexing, slices, methods, splitting/joining, formatting, dictionaries, dictionary iteration, sets, tuples, and collection selection. **Project:** an incident-note formatter that de-duplicates tags and produces stable output.
+Prerequisite: Watchtower Judgement. `for`, `range`, accumulators, `break`, `continue`, `while`, `enumerate`, and ordered list output. **Boss:** a patrol summary that ignores damaged dispatches, stops at a trail marker, and reports only usable callsigns. Every reference solution and one plausible broken solution per lesson run through the browser grader.
 
 ## Chapter 5 — Functions That Last (10 lessons) ⚪
 

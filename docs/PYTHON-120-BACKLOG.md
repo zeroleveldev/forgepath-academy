@@ -46,9 +46,9 @@ Prerequisite: Archive Engines. Classes, instances, attributes, constructors, met
 
 Prerequisite: Clockwork Hall. Linear search, frequency maps, sort keys, stack/queue behavior, traversal, algorithm choice, Big-O intuition, bounded recursion, and debugging correctness. **Boss:** independently build a route-priority planner. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
-## Chapter 12 — Python Field Project (10 lessons) ⚪
+## Chapter 12 — Last Light: Practical Automation and Final Projects (10 lessons) ✅
 
-Prerequisite: Chapters 1–11. Plan requirements, sketch data, write tests first, implement modules, persist JSON, recover failures, document limits, profile a small case, refactor, and present a functional final project. **Boss:** an offline expedition log with import/export, filtering, tests, and a written tradeoff note.
+Prerequisite: Routeforge. Browser-local automation boundaries, command-line/data-processing concepts without false native-access claims, JSON record decoding, defensive validation, normalization, dry-run planning, behavioral test design, focused refactoring, project checklists, and the final independent safe-automation planner. **Boss:** an empty-editor realm mastery project with written requirements, five executable behavioral rubric criteria, detailed grade breakdown, persisted separate realm-mastery state, and a gate that records mastery only when every mandatory criterion passes. It returns reviewable preview data only; it does not claim native OS, network, or browser-control execution.
 
 ## Release gates
 

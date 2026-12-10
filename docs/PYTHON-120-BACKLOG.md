@@ -38,9 +38,9 @@ Prerequisite: Gatehouse Registers. Tracebacks, exceptions, safe recovery, valida
 
 Prerequisite: Workshop Keep. Browser-safe file concepts, JSON encode/decode, record validation, deterministic transformations, module/import concepts, and defensive parsing. **Boss:** independently restore a structured archive report. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
-## Chapter 10 — Data Structures and Algorithms (10 lessons) ⚪
+## Chapter 10 — Clockwork Hall: Object-Oriented Programming (10 lessons) ✅
 
-Prerequisite: Objects and Tests. Linear search, counting, frequency maps, sorting keys, stacks, queues, recursion limits, Big-O intuition, and selecting structures. **Project:** a route-priority planner that compares predictable data sets.
+Prerequisite: Archive Engines. Classes, instances, attributes, constructors, methods, `__repr__`, equality, composition, invariants, and selecting classes versus dictionaries. **Boss:** independently build a clockwork workshop inventory model. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
 ## Chapter 11 — Defensive Programming and Data Safety (10 lessons) ⚪
 

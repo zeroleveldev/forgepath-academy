@@ -34,9 +34,9 @@ Prerequisite: Supply Lines. Dictionary creation, lookup, safe `get`, updates, it
 
 Prerequisite: Gatehouse Registers. Tracebacks, exceptions, safe recovery, validation, assertions, edge cases, debugging output, and defensive record parsing. **Boss:** independently repair a damaged keep-log parser. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
-## Chapter 9 — Modules and Automation (10 lessons) ⚪
+## Chapter 9 — Archive Engines: Files, JSON and Modules (10 lessons) ✅
 
-Prerequisite: Files and Objects. Imports, standard library exploration, `pathlib`, `datetime`, `random` with seeded tests, command-line argument concepts, environment limitations in browsers, and automation design. **Project:** a deterministic housekeeping report using only virtual files.
+Prerequisite: Workshop Keep. Browser-safe file concepts, JSON encode/decode, record validation, deterministic transformations, module/import concepts, and defensive parsing. **Boss:** independently restore a structured archive report. Guided and distinct empty-editor assessment contracts run through the browser grader.
 
 ## Chapter 10 — Data Structures and Algorithms (10 lessons) ⚪
 

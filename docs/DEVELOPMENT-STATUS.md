@@ -1,10 +1,10 @@
 # Forgepath Academy development status
 
-Updated for the verified **v1.9.0** public release. This distinguishes shipped, test-backed work from planned work. No item marked planned is represented as usable on the public site.
+Updated for the verified **v1.10.0** public release. This distinguishes shipped, test-backed work from planned work. No item marked planned is represented as usable on the public site.
 
 ## Implemented and tested locally
 
-- **Original Python curriculum:** 80 sequential interactive beginner lessons across eight chapters, adding Workshop Keep (Errors and Debugging). Every lesson includes an objective, explanation, commented example, three hints, common-mistake explanations, functional tests, independent assessment, and chapter boss; each completed chapter also includes a debugging quest.
+- **Original Python curriculum:** 90 sequential interactive beginner lessons across nine chapters, adding Archive Engines (Files, JSON and Modules). Every lesson includes an objective, explanation, commented example, three hints, common-mistake explanations, functional tests, independent assessment, and chapter boss; each completed chapter also includes a debugging quest.
 - **Independent assessment:** guided practice and independent mastery are tracked separately. Assessments open with an empty editor, use behavior-based grading, preserve their own drafts, retain guided progress, and record whether mastery followed any opened guided hint.
 - **Real Python learning engine:** CodeMirror editor, self-hosted Pyodide in a terminable module worker, separate Run and Submit actions, bounded source/output, visible stdout/stderr/tracebacks, eight-second timeout recovery, and behavior-based functional grading.
 - **Progress safeguards:** sequential unlocks only after passing behavior contracts; automatic local drafts; validated First Flame-only import/export; malformed, unknown, duplicate, or out-of-order backups are rejected.
@@ -19,7 +19,7 @@ Updated for the verified **v1.9.0** public release. This distinguishes shipped, 
 
 ## Planned, not yet implemented
 
-- **Python 120:** Four further quality-gated chapters remain; see [`PYTHON-120-BACKLOG.md`](PYTHON-120-BACKLOG.md). The first 80 lessons across the first eight chapters are complete; the remaining 40 lessons are not yet implemented.
+- **Python 120:** Three further quality-gated chapters remain; see [`PYTHON-120-BACKLOG.md`](PYTHON-120-BACKLOG.md). The first 90 lessons across the first nine chapters are complete; the remaining 30 lessons are not yet implemented.
 - **Realm map and RPG systems:** rename/rebuild the map around six original realms — First Flame, Iron Citadel, Arcane Foundry, Stormbound Isles, Abyssal Forge, and Tower of Logic — then add meaningful classes, equipment, achievements, story gates, skill trees, and project bosses.
 - **Other execution engines:** isolated JavaScript execution; constrained browser Bash with an explicit virtual environment; optional local runners for Bash/Linux and C; simulated-network labs only. None is currently advertised as live execution.
 - **Cross-device/offline:** whole-academy versioned backup, then carefully tested service-worker caching. Current backups cover only First Flame, intentionally leaving unrelated saved progress alone.
